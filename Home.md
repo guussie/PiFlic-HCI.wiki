@@ -28,7 +28,7 @@ Add the following to the end of the file:
 
 Save and exit.
 
-Change the samba password:
+Change the samba password (Source: [http://blog.nextthing.co/secure-a-chip/](http://blog.nextthing.co/secure-a-chip/) ):
 
     sudo smbpasswd -a chip
 
