@@ -75,3 +75,6 @@ Make sure the first variable looks like this:
 
     BLUETOOTH_ENABLED=0
 
+Save, exit and reboot.
+
+
