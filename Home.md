@@ -66,3 +66,12 @@ Now reboot the system
     sudo reboot
 
 And log in again with your new credentials. Note that C.H.I.P. will not revert to the usual Terminal prompt.
+
+Disable the bluez stack:
+
+    sudo nano /etc/default/bluetooth
+
+Make sure the first variable looks like this:
+
+    BLUETOOTH_ENABLED=0
+
