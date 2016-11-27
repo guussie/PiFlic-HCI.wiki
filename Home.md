@@ -77,8 +77,15 @@ Make sure the first variable looks like this:
 
 Save, exit and reboot.
 
-Install automake
+Install make
 
-    sudo nano automake
+    sudo apt-get install make
 
+Install c++ and other essential stuff:
+
+    sudo apt-get install build-essential
+
+Run flicd:
+
+    ./flicd -f flic.sqlite3
 
