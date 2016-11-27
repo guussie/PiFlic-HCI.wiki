@@ -77,4 +77,8 @@ Make sure the first variable looks like this:
 
 Save, exit and reboot.
 
+Install automake
+
+    sudo nano automake
+
 
