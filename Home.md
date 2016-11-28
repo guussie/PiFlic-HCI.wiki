@@ -89,3 +89,13 @@ Run flicd:
 
     ./flicd -f flic.sqlite3
 
+Move to the simple client directory:
+
+    cd
+    cd fl*
+    cd sim*
+
+Compile the software:
+
+    make
+
